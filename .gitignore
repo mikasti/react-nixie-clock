@@ -1,0 +1,15 @@
+../../Desktop/react-chat-example-main/node_modules
+### VisualStudioCode ###
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+node_modules
+/dist/
+/.idea/.gitignore
+/.idea/compiler.xml
+/.idea/modules.xml
+/.idea/react-nixie-clock.iml
+/test-results.log
+/.idea/vcs.xml
