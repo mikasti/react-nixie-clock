@@ -1,7 +1,7 @@
 {
-  "name": "react_cimema_booking_app",
+  "name": "react_nixie_clock_app",
   "version": "1.0.0",
-  "description": "React cinema booking app using a bunch of tech stuff inside",
+  "description": "React Nixie style clock app",
   "scripts": {
     "start": "cross-env REACT_APP_USE_MOCK=true REACT_APP_API_URL=http://localhost:3000 webpack-dev-server",
     "build": "NODE_ENV='production' webpack",

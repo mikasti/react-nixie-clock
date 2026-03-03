@@ -71,6 +71,7 @@ module.exports = {
   plugins: [
     new HtmlWebpackPlugin({
       template: "./src/index.html",
+      favicon: "./src/assets/favicon.png",
     }),
     new ESLintPlugin({
       extensions: ["ts", "tsx", "js", "jsx"],
